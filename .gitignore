@@ -2,3 +2,4 @@ build
 *.elf
 *.csv
 .vscode
+*.txt
